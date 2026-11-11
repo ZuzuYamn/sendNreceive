@@ -1,16 +1,26 @@
-#include <stddef.h>
-#include <unistd.h>
-#include <stdio.h>
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_strnstr.c                                       :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: jyammine <jyammine@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/11 13:17:25 by jyammine          #+#    #+#             */
+/*   Updated: 2026/11/11 13:33:17 by jyammine         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "libft.h"
 
 char	*ft_strnstr(const char *big, const char *little, size_t len)
 {
-	size_t	i;;
+	size_t	i;
 	size_t	j;
 
 	if (little[0] == '\0')
 		return ((char *)big);
 	i = 0;
-	while ( i < len && big[i])
+	while (i < len && big[i])
 	{
 		j = 0;
 		while (big[i + j] == little[j] && (i + j) < len)
@@ -24,6 +34,7 @@ char	*ft_strnstr(const char *big, const char *little, size_t len)
 	return (NULL);
 }
 
+/*
 void	check(int test_num, char *ft_res, char *exp_res, const char *desc)
 {
 	if (ft_res == exp_res)
@@ -40,33 +51,33 @@ int	main(void)
 	const char	*overlap = "aaabcabcd";
 	const char	*with_null = "42\0cursus";
 
-	// 1. Basic match in the middle
+	//Basic match in the middle
 	check(1, ft_strnstr(haystack, "Bar", 11), (char *)(haystack + 4),
 		"Basic substring match");
 
-	// 2. Match at the very beginning (index 0)
+	//Match at the very beginning (index 0)
 	check(2, ft_strnstr(haystack, "Foo", 11), (char *)haystack,
 		"Match at index 0");
 
-	// 3. Exact boundary match (len is just enough to include "Bar")
+	//Exact boundary match (len is just enough to include "Bar")
 	check(3, ft_strnstr(haystack, "Bar", 7), (char *)(haystack + 4),
 		"Exact len boundary (len = 7)");
 
-	// 4. Cut off by len by 1 byte ("Ba" fits in 6, but 'r' is at index 6)
+	//Cut off by len by 1 byte ("Ba" fits in 6, but 'r' is at index 6)
 	check(4, ft_strnstr(haystack, "Bar", 6), NULL,
 		"Substring cut off by len (len = 6)");
 
-	// 5. Empty little string (must always return big, even when len = 0)
+	//Empty little string (must always return big, even when len = 0)
 	check(5, ft_strnstr(haystack, "", 11), (char *)haystack,
 		"Empty little string");
 	check(6, ft_strnstr(haystack, "", 0), (char *)haystack,
 		"Empty little string with len = 0");
 
-	// 6. Empty big string with non-empty little
+	//Empty big string with non-empty little
 	check(7, ft_strnstr("", "Bar", 5), NULL,
 		"Empty big string");
 
-	// 7. Overlapping partial match ("aaabcabcd" searching for "abcd")
+	//Overlapping partial match ("aaabcabcd" searching for "abcd")
 	check(8, ft_strnstr(overlap, "abcd", 9), (char *)(overlap + 5),
 		"Overlapping partial prefix match");
 
@@ -84,3 +95,4 @@ int	main(void)
 
 	return (0);
 }
+*/

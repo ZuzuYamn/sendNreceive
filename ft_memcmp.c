@@ -1,9 +1,20 @@
-#include <stddef.h>
-#include <unistd.h>
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_memcmp.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: jyammine <jyammine@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/11 13:19:57 by jyammine          #+#    #+#             */
+/*   Updated: 2026/11/11 13:31:31 by jyammine         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {
-	size_t	i;
+	size_t				i;
 	const unsigned char	*str1;
 	const unsigned char	*str2;
 
@@ -19,9 +30,7 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 	return (0);
 }
 
-#include <stdio.h>
-#include <string.h>
-
+/*
 int	same_sign(int a, int b)
 {
 	if (a == 0 && b == 0)
@@ -51,12 +60,12 @@ int	main(void)
 	int			arr2[] = {1, 2, 9, 4};
 	void		*null_ptr = NULL;
 
-	// 1. Identical buffers
+	//Identical buffers
 	check(1, ft_memcmp("42cursus", "42cursus", 8),
 		memcmp("42cursus", "42cursus", 8),
 		"Identical strings");
 
-	// 2. Basic mismatch (s1 < s2 and s1 > s2)
+	//Basic mismatch (s1 < s2 and s1 > s2)
 	check(2, ft_memcmp("abc", "abd", 3),
 		memcmp("abc", "abd", 3),
 		"Mismatch at last byte (s1 < s2)");
@@ -64,17 +73,17 @@ int	main(void)
 		memcmp("abd", "abc", 3),
 		"Mismatch at last byte (s1 > s2)");
 
-	// 3. Mismatch just outside boundary n
+	//Mismatch just outside boundary n
 	check(4, ft_memcmp("abcX", "abcY", 3),
 		memcmp("abcX", "abcY", 3),
 		"Difference at index 3 ignored when n = 3");
 
-	// 4. Comparing PAST a null terminator (unlike strncmp)
+	//Comparing PAST a null terminator (unlike strncmp)
 	check(5, ft_memcmp(b1, b2, 11),
 		memcmp(b1, b2, 11),
 		"Mismatch after null byte ('A' vs 'B')");
 
-	// 5. Unsigned char cast test (0xFF = 255, must be > 0x7F = 127)
+	//Unsigned char cast test (0xFF = 255, must be > 0x7F = 127)
 	check(6, ft_memcmp("\xff", "\x7f", 1),
 		memcmp("\xff", "\x7f", 1),
 		"Unsigned char comparison (0xFF vs 0x7F)");
@@ -82,7 +91,7 @@ int	main(void)
 		memcmp("\x00", "\x80", 1),
 		"Null byte vs non-ASCII byte (0x00 vs 0x80)");
 
-	// 6. Zero length (n = 0) with completely different strings
+	//Zero length (n = 0) with completely different strings
 	check(8, ft_memcmp("hello", "world", 0),
 		memcmp("hello", "world", 0),
 		"Zero length (n = 0) always returns 0");
@@ -98,3 +107,4 @@ int	main(void)
 
 	return (0);
 }
+*/

@@ -1,6 +1,16 @@
-#include <stdio.h>
-#include <string.h>
-#include <stdlib.h>
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_strdup.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: jyammine <jyammine@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/11 13:18:58 by jyammine          #+#    #+#             */
+/*   Updated: 2026/11/11 13:31:57 by jyammine         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
+#include "libft.h"
 
 char	*ft_strdup(const char *s)
 {
@@ -24,7 +34,7 @@ char	*ft_strdup(const char *s)
 	return (dup);
 }
 
-
+/*
 void	check(int test_num, const char *src, const char *desc)
 {
 	char	*ft_res;
@@ -45,19 +55,19 @@ int	main(void)
 {
 	char	*dup;
 
-	// 1. Standard string
+	//Standard string
 	check(1, "42 cursus", "Basic string duplication");
 
-	// 2. Empty string "" (must allocate 1 byte containing '\0')
+	//Empty string "" (must allocate 1 byte containing '\0')
 	check(2, "", "Empty string");
 
-	// 3. Single character
+	//Single character
 	check(3, "A", "Single character");
 
-	// 4. String with spaces and special characters
+	//String with spaces and special characters
 	check(4, "Hello\tWorld\n!@#$%^&*()", "Special characters and whitespace");
 
-	// 5. Verify deep copy (modifying duplicate does NOT affect original)
+	//Verify deep copy (modifying duplicate does NOT affect original)
 	dup = ft_strdup("immutable");
 	dup[0] = 'X';
 	if (strcmp(dup, "Xmmutable") == 0)
@@ -68,3 +78,4 @@ int	main(void)
 
 	return (0);
 }
+*/
