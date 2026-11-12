@@ -6,11 +6,12 @@
 /*   By: jyammine <jyammine@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 15:50:58 by jyammine          #+#    #+#             */
-/*   Updated: 2026/11/11 15:28:46 by jyammine         ###   ########.fr       */
+/*   Updated: 2026/11/12 16:23:29 by jyammine         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
+
 size_t	ft_strlen(const char *c)
 {
 	size_t	i;

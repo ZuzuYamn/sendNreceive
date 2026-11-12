@@ -6,7 +6,7 @@
 /*   By: jyammine <jyammine@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/10 16:45:45 by jyammine          #+#    #+#             */
-/*   Updated: 2026/11/11 13:34:49 by jyammine         ###   ########.fr       */
+/*   Updated: 2026/11/12 16:30:43 by jyammine         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ void	*ft_memmove(void *dest, void const *src, size_t n)
 {
 	unsigned char	*s;
 	unsigned char	*d;
-	size_t				i;
+	size_t			i;
 
 	if (!dest && !src)
 		return (0);

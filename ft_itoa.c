@@ -6,7 +6,7 @@
 /*   By: jyammine <jyammine@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 16:12:20 by jyammine          #+#    #+#             */
-/*   Updated: 2026/11/11 16:13:51 by jyammine         ###   ########.fr       */
+/*   Updated: 2026/11/12 16:29:10 by jyammine         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,6 +31,7 @@ static int	len(long nb)
 	}
 	return (len);
 }
+
 char	*ft_itoa(int n)
 {
 	char	*str;

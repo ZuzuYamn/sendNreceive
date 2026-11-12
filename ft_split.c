@@ -6,16 +6,16 @@
 /*   By: jyammine <jyammine@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/11 15:56:56 by jyammine          #+#    #+#             */
-/*   Updated: 2026/11/11 16:09:34 by jyammine         ###   ########.fr       */
+/*   Updated: 2026/11/12 16:34:13 by jyammine         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-static int  count_str(char const *str, char c)
+static int	count_str(char const *str, char c)
 {
-	int    i;
-	int    count;
+	int		i;
+	int		count;
 
 	count = 0;
 	i = 0;
@@ -31,9 +31,9 @@ static int  count_str(char const *str, char c)
 	return (count);
 }
 
-static int  strlen_sep(char const *str, char c)
+static int	strlen_sep(char const *str, char c)
 {
-	int    i;
+	int		i;
 
 	i = 0;
 	while (str[i] && str[i] != c)
@@ -41,11 +41,11 @@ static int  strlen_sep(char const *str, char c)
 	return (i);
 }
 
-static char *word(char const *str, char c)
+static char	*word(char const *str, char c)
 {
-	int       len;
-	int       i;
-	char   *word;
+	int		len;
+	int		i;
+	char	*word;
 
 	i = 0;
 	len = strlen_sep(str, c);
@@ -61,17 +61,18 @@ static char *word(char const *str, char c)
 	return (word);
 }
 
-static void free_all(char **strs, int i)
+static int	free_all(char **strs, int i)
 {
 	while (i-- > 0)
 		free(strs[i]);
 	free(strs);
+	return (NULL);
 }
 
-char    **ft_split(char const *str, char c)
+char	**ft_split(char const *str, char c)
 {
-	char   **strs;
-	int       i;
+	char	**strs;
+	int		i;
 
 	i = 0;
 	strs = (char **)malloc(sizeof(char *) * (count_str(str, c) + 1));
@@ -85,10 +86,7 @@ char    **ft_split(char const *str, char c)
 		{
 			strs[i] = word(str, c);
 			if (!strs[i])
-			{
-				free_all(strs, i);
-				return (NULL);
-			}
+				return (free_all(strs, i));
 			i++;
 		}
 		while (*str && *str != c)
