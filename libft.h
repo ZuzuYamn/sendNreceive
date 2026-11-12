@@ -17,6 +17,12 @@
 # include <unistd.h>
 # include <stdlib.h>
 
+typedef struct	s_list
+{
+	void			*content;
+	struct	s_list	*next;
+}					t_list;
+
 char			*ft_itoa(int n);
 int				ft_isalpha(int c);
 int				ft_isdigit(int c);
@@ -25,8 +31,11 @@ int				ft_isascii(int c);
 int				ft_isprint(int c);
 int				ft_toupper(int c);
 int				ft_tolower(int c);
+int				ft_lstsize(t_list *lst);
 size_t			ft_strlen(const char *s);
+t_list			*ft_lstlast(t_list *lst);
 int				ft_atoi(const char *nptr);
+t_list			*ft_lstnew(void *content);
 char			*ft_strdup(const char *s);
 void			ft_putnbr_fd(int n, int fd);
 void			ft_bzero(void *s, size_t n);
@@ -39,6 +48,7 @@ int				ft_checkin(char const *s, char c);
 void			*ft_calloc(size_t n, size_t size);
 char			**ft_split(char const *str, char c);
 void			*ft_memset(void *s, int c, size_t n);
+void			ft_lstadd_front(t_list **lst, t_list *new);
 void			*ft_memchr(const void *s, int c, size_t n);
 char			*ft_strjoin(char const *s1, char const *s2);
 char			*ft_strtrim(char const *s1, char const *set);
