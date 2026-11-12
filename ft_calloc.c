@@ -21,7 +21,7 @@ void	*ft_calloc(size_t n, size_t size)
 	total = n * size;
 	if (size != 0 && total / size != n)
 		return (NULL);
-	if (total = 0)
+	if (total == 0)
 		total = 1;
 	ptr = (unsigned char *)malloc(total);
 	if (ptr == NULL)

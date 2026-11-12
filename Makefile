@@ -21,11 +21,13 @@ SRCS	= ft_atoi.c \
 		  ft_memset.c \
 		  ft_split.c \
 		  ft_strdup.c \
+		  ft_striteri.c \
 		  ft_strchr.c \
 		  ft_strjoin.c \
 		  ft_strlcat.c \
 		  ft_strlcpy.c \
 		  ft_strlen.c \
+		  ft_strmapi.c \
 		  ft_strncmp.c \
 		  ft_strnstr.c \
 		  ft_strrchr.c \

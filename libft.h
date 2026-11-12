@@ -44,6 +44,7 @@ int				ft_memcmp(const void *s1, const void *s2, size_t n);
 size_t			ft_strlcat(char *dest, char const *src, size_t size);
 size_t			ft_strlcpy(char *dest, char const *src, size_t size);
 int				ft_strncmp(char const *s1, char const *s2, size_t n);
+void			ft_striteri(char *s, void (*f)(unsigned int, char *));
 char			*ft_strmapi(char const *s, char (*f)(unsigned int, char));
 char			*ft_substr(char const *s, unsigned int start, size_t len);
 char			*ft_strnstr(const char *big, const char *little, size_t len);

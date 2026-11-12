@@ -12,10 +12,10 @@
 
 #include "libft.h"
 
-static int	count_str(char const *str, char c)
+static int  count_str(char const *str, char c)
 {
-	int	i;
-	int	count;
+	int    i;
+	int    count;
 
 	count = 0;
 	i = 0;
@@ -31,9 +31,9 @@ static int	count_str(char const *str, char c)
 	return (count);
 }
 
-static int	strlen_sep(char const *str, char c)
+static int  strlen_sep(char const *str, char c)
 {
-	int	i;
+	int    i;
 
 	i = 0;
 	while (str[i] && str[i] != c)
@@ -41,11 +41,11 @@ static int	strlen_sep(char const *str, char c)
 	return (i);
 }
 
-static char	*word(char const *str, char c)
+static char *word(char const *str, char c)
 {
-	int		len;
-	int		i;
-	char	*word;
+	int       len;
+	int       i;
+	char   *word;
 
 	i = 0;
 	len = strlen_sep(str, c);
@@ -61,17 +61,17 @@ static char	*word(char const *str, char c)
 	return (word);
 }
 
-static void	free_all(char **strs, int i)
+static void free_all(char **strs, int i)
 {
 	while (i-- > 0)
 		free(strs[i]);
 	free(strs);
 }
 
-char	**ft_split(char const *str, char c)
+char    **ft_split(char const *str, char c)
 {
-	char	**strs;
-	int		i;
+	char   **strs;
+	int       i;
 
 	i = 0;
 	strs = (char **)malloc(sizeof(char *) * (count_str(str, c) + 1));
@@ -103,7 +103,7 @@ char	**ft_split(char const *str, char c)
 // 	int i= 0;
 // 	char **split = ft_split("  Hello   kifik mniha?", '\0');
 // 	while (split[i]){
-// 		printf("%s\n", split[i]);
+// 		printf("%s", split[i]);
 // 		i++;
 // 	}
 // }
