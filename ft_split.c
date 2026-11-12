@@ -50,6 +50,8 @@ static char	*word(char const *str, char c)
 	i = 0;
 	len = strlen_sep(str, c);
 	word = (char *)malloc(sizeof(char) * (len + 1));
+	if (!word)
+		return (NULL);
 	while (i < len)
 	{
 		word[i] = str[i];
@@ -59,6 +61,13 @@ static char	*word(char const *str, char c)
 	return (word);
 }
 
+static void	free_all(char **strs, int i)
+{
+	while (i-- > 0)
+		free(strs[i]);
+	free(strs);
+}
+
 char	**ft_split(char const *str, char c)
 {
 	char	**strs;
@@ -66,6 +75,8 @@ char	**ft_split(char const *str, char c)
 
 	i = 0;
 	strs = (char **)malloc(sizeof(char *) * (count_str(str, c) + 1));
+	if (!strs)
+		return (NULL);
 	while (*str)
 	{
 		while (*str && *str == c)
@@ -73,6 +84,11 @@ char	**ft_split(char const *str, char c)
 		if (*str)
 		{
 			strs[i] = word(str, c);
+			if (!strs[i])
+			{
+				free_all(strs, i);
+				return (NULL);
+			}
 			i++;
 		}
 		while (*str && *str != c)

@@ -12,20 +12,29 @@
 
 #include "libft.h"
 
-void	*ft_memmove(void *dest, void *src, size_t n)
+void	*ft_memmove(void *dest, void const *src, size_t n)
 {
-	unsigned char	*c;
+	unsigned char	*s;
 	unsigned char	*d;
 	size_t				i;
 
-	c = (unsigned char *) dest;
-	d = (unsigned char *) src;
-	if (!d && !c)
+	if (!dest && !src)
 		return (0);
-	while (i < n)
+	d = (unsigned char *) dest;
+	s = (unsigned char *) src;
+	if (d < s)
 	{
-		c[i] = d[i];
-		i++;
+		i = 0;
+		while (i < n)
+		{
+			d[i] = s[i];
+			i++;
+		}
+	}
+	else
+	{
+		while (n--)
+			d[n] = s[n];
 	}
 	return (dest);
 }

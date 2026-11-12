@@ -24,12 +24,12 @@ char	*ft_strtrim(char const *s1, char const *set)
 	x = 0;
 	while (ft_checkin(set, s1[i]))
 		i++;
-	while (ft_checkin(set, s1[j]))
+	while (j >= i && ft_checkin(set, s1[j]))
 		j--;
-	ret = (char *)malloc(j - i);
+	ret = (char *)malloc(j - i + 2);
 	if (!ret)
 		return (NULL);
-	while (i < j)
+	while (i <= j)
 		ret[x++] = s1[i++];
 	ret[x] = '\0';
 	return (ret);

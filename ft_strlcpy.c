@@ -12,9 +12,9 @@
 
 #include "libft.h"
 
-size_t	ft_strlcpy(char *dest, char *src, size_t size)
+size_t	ft_strlcpy(char *dest, char const *src, size_t size)
 {
-	unsigned int	i;
+	size_t			i;
 	unsigned int	src_len;
 
 	src_len = 0;

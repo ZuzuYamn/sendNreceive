@@ -17,6 +17,8 @@ static int	len(long nb)
 	int	len;
 
 	len = 0;
+	if (nb == 0)
+		len++;
 	if (nb < 0)
 	{
 		nb *= -1;
@@ -40,12 +42,9 @@ char	*ft_itoa(int n)
 	str = (char *)malloc(i + 1);
 	if (!str)
 		return (NULL);
-	str[i--] = '\0';
+	str[i] = '\0';
 	if (nb == 0)
-	{
-		str[0] = 48;
-		return (str);
-	}
+		str[0] = '0';
 	if (nb < 0)
 	{
 		str[0] = '-';
@@ -53,9 +52,8 @@ char	*ft_itoa(int n)
 	}
 	while (nb > 0)
 	{
-		str[i] = (nb % 10) + '0';
+		str[--i] = (nb % 10) + '0';
 		nb /= 10;
-		i--;
 	}
 	return (str);
 }

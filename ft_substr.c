@@ -15,13 +15,21 @@
 char	*ft_substr(char const *s, unsigned int start, size_t len)
 {
 	char			*ret;
+	size_t			s_len;
 	unsigned int	i;
 
-	i = 0;
+	if (!s)
+		return (NULL);
+	s_len = ft_strlen(s);
+	if (start >= s_len)
+		return (ft_strdup(""));
+	if (len > s_len - start)
+		len = s_len - start;
 	ret = (char *)malloc(len + 1);
 	if (!ret)
 		return (NULL);
-	while (i < len && s[start + i])
+	i = 0;
+	while (i < len)
 	{
 		ret[i] = s[start + i];
 		i++;

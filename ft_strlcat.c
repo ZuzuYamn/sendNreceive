@@ -12,11 +12,11 @@
 
 #include "libft.h"
 
-size_t	ft_strlcat(char *dest, char *src, size_t size)
+size_t	ft_strlcat(char *dest, char const *src, size_t size)
 {
 	unsigned int	dest_len;
 	unsigned int	src_len;
-	unsigned int	i;
+	size_t			i;
 
 	dest_len = 0;
 	src_len = 0;
