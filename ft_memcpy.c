@@ -16,7 +16,7 @@ void	*ft_memcpy(void *dest, void *src, size_t n)
 {
 	unsigned char	*c;
 	unsigned char	*d;
-	int				i;
+	size_t				i;
 
 	if (!dest && !src)
 		return (0);

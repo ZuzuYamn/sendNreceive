@@ -16,7 +16,7 @@ void	*ft_memmove(void *dest, void *src, size_t n)
 {
 	unsigned char	*c;
 	unsigned char	*d;
-	int				i;
+	size_t				i;
 
 	c = (unsigned char *) dest;
 	d = (unsigned char *) src;
