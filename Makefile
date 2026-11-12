@@ -19,6 +19,10 @@ SRCS	= ft_atoi.c \
 		  ft_memcpy.c \
 		  ft_memmove.c \
 		  ft_memset.c \
+		  ft_putchar_fd.c \
+		  ft_putendl_fd.c \
+		  ft_putnbr_fd.c \
+		  ft_putstr_fd.c \
 		  ft_split.c \
 		  ft_strdup.c \
 		  ft_striteri.c \
@@ -36,8 +40,6 @@ SRCS	= ft_atoi.c \
 		  ft_tolower.c \
 		  ft_toupper.c
 # Still to add to SRCS once written:
-# ft_strmapi.c ft_striteri.c ft_putchar_fd.c ft_putstr_fd.c
-# ft_putendl_fd.c ft_putnbr_fd.c
 # ft_lstnew.c ft_lstadd_front.c ft_lstsize.c ft_lstlast.c ft_lstadd_back.c
 # ft_lstdelone.c ft_lstclear.c ft_lstiter.c ft_lstmap.c
 
@@ -58,5 +60,3 @@ fclean: clean
 	$(RM) $(NAME)
 
 re: fclean all
-
-.PHONY: all clean fclean re
