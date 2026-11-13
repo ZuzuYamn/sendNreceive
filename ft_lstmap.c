@@ -31,10 +31,9 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 	t_list	*new_lst;
 	t_list	*node;
 	t_list	*tail;
-	void	*content;
 
 	if (!lst || !f || !del)
-		return ;
+		return (NULL);
 	new_lst = NULL;
 	node = NULL;
 	while (lst)

@@ -17,10 +17,10 @@ void	ft_lstclear(t_list **lst, void (*del)(void*))
 	t_list	*cur;
 	t_list	*next;
 
-	if (!*lst)
+	if (!*lst || !del)
 		return ;
 	cur = *lst;
-	while (cur->next)
+	while (cur)
 	{
 		next = cur->next;
 		ft_lstdelone(cur, del);

@@ -61,7 +61,7 @@ static char	*word(char const *str, char c)
 	return (word);
 }
 
-static int	free_all(char **strs, int i)
+static void	*free_all(char **strs, int i)
 {
 	while (i-- > 0)
 		free(strs[i]);
@@ -86,7 +86,7 @@ char	**ft_split(char const *str, char c)
 		{
 			strs[i] = word(str, c);
 			if (!strs[i])
-				return (free_all(strs, i));
+				return ((char **)free_all(strs, i));
 			i++;
 		}
 		while (*str && *str != c)
