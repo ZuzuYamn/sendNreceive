@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+    <option name="/Default/Housekeeping/GlobalSettingsUpgraded/IsUpgraded/@EntryValue" value="true" type="bool" />
+  </component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeRunConfigurationManager">
+    <generated />
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="true" CONFIG_NAME="Debug" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="bc10c436-2d26-417a-a4b2-c819e0056472" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/Makefile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/ft_itobase.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/ft_print_utils.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/ft_printf.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/ft_printf.h" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/Makefile" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_atoi.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_bzero.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_calloc.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_isalnum.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_isalpha.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_isascii.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_isdigit.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_isprint.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_itoa.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_lstadd_back.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_lstadd_front.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_lstclear.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_lstdelone.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_lstiter.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_lstlast.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_lstmap.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_lstnew.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_lstsize.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_memchr.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_memcmp.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_memcpy.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_memmove.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_memset.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_putchar_fd.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_putendl_fd.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_putnbr_fd.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_putstr_fd.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_split.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_strchr.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_strdup.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_striteri.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_strjoin.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_strlcat.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_strlcpy.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_strlen.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_strmapi.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_strncmp.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_strnstr.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_strrchr.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_strtrim.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_substr.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_tolower.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/ft_toupper.c" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/libft/libft.h" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Milestone_1/ft_printf/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/Milestone_1/ft_printf/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Milestone_1/ft_printf/tester/p_test" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;ZuzuYamn&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ZuzuYamn/sendNreceive.git&quot;,
+    &quot;accountId&quot;: &quot;44cffa7f-d2a3-4697-950c-6032bc878615&quot;
+  }
+}</component>
+  <component name="MacroExpansionManager">
+    <option name="directoryName" value="VQHSDfIZ" />
+  </component>
+  <component name="MakefileLocalSettings">
+    <option name="availableProjects">
+      <map>
+        <entry>
+          <key>
+            <ExternalProjectPojo>
+              <option name="name" value="42Beirut" />
+              <option name="path" value="$PROJECT_DIR$" />
+            </ExternalProjectPojo>
+          </key>
+          <value>
+            <list>
+              <ExternalProjectPojo>
+                <option name="name" value="42Beirut" />
+                <option name="path" value="$PROJECT_DIR$" />
+              </ExternalProjectPojo>
+            </list>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="projectSyncType">
+      <map>
+        <entry key="$PROJECT_DIR$" value="RE_IMPORT" />
+      </map>
+    </option>
+  </component>
+  <component name="ProjectApplicationVersion">
+    <option name="ide" value="CLion" />
+    <option name="majorVersion" value="2025" />
+    <option name="minorVersion" value="3.3" />
+    <option name="productBranch" value="Classic" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1
+}</component>
+  <component name="ProjectId" id="3MJSSRwTxLV5qspjrKfvjPnnVHu" />
+  <component name="ProjectStatusUIService">{
+  &quot;uiKindId&quot;: &quot;Widget&quot;
+}</component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.RadMigrateCodeStyle&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cf.first.check.clang-format&quot;: &quot;false&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/zouzou/University/42Beirut/Milestone_1/ft_printf&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;org.rust.first.attach.projects&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;consents&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/Milestone_1/ft_printf" />
+    </key>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="bc10c436-2d26-417a-a4b2-c819e0056472" name="Changes" comment="" />
+      <created>1795067177999</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795067177999</updated>
+      <workItem from="1795067180222" duration="7000" />
+      <workItem from="1795067226290" duration="1699000" />
+      <workItem from="1795077674097" duration="30000" />
+      <workItem from="1795078749146" duration="9000" />
+      <workItem from="1795098687154" duration="415000" />
+      <workItem from="1795154368140" duration="36000" />
+      <workItem from="1795165228419" duration="10000" />
+      <workItem from="1795184553758" duration="23000" />
+      <workItem from="1795254530659" duration="5935000" />
+      <workItem from="1795591885420" duration="671000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
