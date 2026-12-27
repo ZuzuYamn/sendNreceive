@@ -32,10 +32,9 @@ def give_bmi(height: list[int | float],
 
 def apply_limit(bmi: list[int | float], limit: int) -> list[bool]:
     """Return a list of booleans, True when the BMI is above the limit.
-
-    Raises TypeError if bmi is not a list of int/float or if the limit
-    is not a number.
-    """
+Raises TypeError if bmi is not a list of int/float or if the limit
+is not a number.
+"""
     check_numbers(bmi, "bmi")
     if isinstance(limit, bool) or not isinstance(limit, (int, float)):
         raise TypeError("limit must be an int")
