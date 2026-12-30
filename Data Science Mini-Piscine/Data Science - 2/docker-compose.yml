@@ -1,0 +1,30 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: piscine
+      POSTGRES_PASSWORD: piscine
+      POSTGRES_DB: piscine
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U piscine -d piscine"]
+      interval: 5s
+      retries: 10
+
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg2://piscine:piscine@db:5432/piscine
+      TABLE_NAME: customers
+    volumes:
+      - .:/app
+    working_dir: /app
+
+volumes:
+  pgdata:
